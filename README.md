@@ -6,7 +6,7 @@ An Instagram bot focused on acting human, powered by ChatGPT, instagram-private-
 
 ```shell
 # clone repository
-git clone https://github.com/ayhamtwam/instagram-ai-chatbot.git
+git clone https://github.com/legenddev-star/instagram-ai-chatbot.git
 
 # install modules
 npm install
